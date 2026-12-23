@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap"> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fffdf4">
+<meta name="description" content="AMBER — независимый каталог переговорных и залов Москвы. Сравните предложения разных компаний и свяжитесь с площадкой напрямую.">
+<title>AMBER — переговорные по всей Москве</title>
+<style>
+:root{--paper:#fffdf5;--white:#fff;--ink:#302d24;--muted:#706b5e;--line:#e6e1d2;--yellow:#f4dd80;--pale:#fff3bd;--deep:#62501a;--green:#3b674e;--radius:19px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #ac8330;outline-offset:3px}.wrap{width:min(1256px,calc(100% - 48px));margin:auto}.muted{color:var(--muted)}.tiny{font-size:.82rem}.small{font-size:.9rem}header{background:var(--paper);border-bottom:1px solid var(--line)}.nav{min-height:79px;display:flex;align-items:center;gap:32px;justify-content:space-between}.logo{font-size:1.55rem;letter-spacing:.20em;font-weight:850;display:flex;align-items:center;gap:9px}.logo-mark{width:20px;height:20px;background:#e5c04d;border-radius:7px 7px 7px 1px;transform:rotate(-10deg)}.nav-links{display:flex;gap:26px;font-size:.94rem;font-weight:600;align-items:center}.nav-links a:hover,.direct:hover{text-decoration:underline;text-underline-offset:4px}.tag-city{display:flex;gap:7px;align-items:center;color:var(--muted);font-size:.9rem}.tag-city:before{content:"";height:9px;width:9px;border:2px solid #a78329;border-radius:50%}.hero{display:grid;grid-template-columns:1.45fr 1fr;min-height:340px;background:var(--pale);border:1px solid #f0e0a1;border-radius:29px;margin:28px 0 25px;overflow:hidden}.hero-main{padding:48px 48px 45px}.eyebrow{font-size:.77rem;text-transform:uppercase;letter-spacing:.14em;font-weight:750;color:#786324}h1,h2,h3,p{margin-top:0}
+.hero-main h1 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: clamp(42px, 5.5vw, 72px);
+    letter-spacing: -0.02em;
+    line-height: 1.04;
+    margin: 16px 0 15px;
+    max-width: 650px;
+    text-transform: uppercase;
+}
+h2{font-family:'Oswald',sans-serif;font-weight:500;font-size:clamp(30px,3.3vw,44px);letter-spacing:-.037em;line-height:1.15;margin:0 0 12px}h3{font-size:1.15rem;line-height:1.3;margin:0}.hero-main p{max-width:570px;color:#554c32;font-size:1.04rem;margin-bottom:24px}.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;border:1px solid transparent;border-radius:11px;min-height:45px;padding:11px 18px;font-weight:700;font-size:.94rem;transition:background .17s,transform .17s;text-align:center;background:var(--yellow)}.btn:hover{background:#ebcd64;transform:translateY(-1px)}.btn-dark{background:var(--ink);color:#fffdf5}.btn-dark:hover{background:#4d4635}.btn-light{background:#fff;border-color:var(--line)}.btn-light:hover{background:var(--paper)}.hero-aside{border-left:1px solid #e7d89d;padding:38px 29px;display:flex;flex-direction:column;justify-content:center;gap:18px;background:#f9eab0}.hero-aside-title{font-size:1rem;font-weight:700;margin:0}.stat-line{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.stat{padding:17px 13px;background:#fff9dd;border-radius:13px}.stat strong{display:block;font-size:1.95rem;font-family:'Oswald',sans-serif;font-weight:600;line-height:1.1}.stat span{font-size:.78rem;color:#675a30}.where{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.where button{background:transparent;border:1px solid #d4bf76;border-radius:8px;padding:9px 2px;font-size:.82rem;font-weight:650;min-height:40px}.where button:hover{background:#fff9dd}.filter-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:29px}.search-row{display:grid;grid-template-columns:2.1fr 1fr;gap:12px}.filter-row{display:grid;grid-template-columns:1.15fr 1.3fr 1.15fr 1fr 1fr;gap:12px;margin-top:13px}.field label{font-size:.78rem;font-weight:700;display:block;margin-bottom:5px;color:#655e4f}.field input,.field select,.field textarea{width:100%;height:45px;border:1px solid #d9d4c5;background:#fffef9;border-radius:9px;padding:10px 12px;min-width:0}.field textarea{height:auto;resize:vertical}.filter-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}.check{display:flex;align-items:center;gap:9px;font-size:.88rem;cursor:pointer}.check input{accent-color:#94741e;width:17px;height:17px}.reset{border:0;background:transparent;text-decoration:underline;text-underline-offset:3px;color:#66582d;font-weight:650;font-size:.88rem;min-height:35px}.catalog-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:14px}.catalog-head p{margin:4px 0 0}.catalog-head select{background:#fff;border:1px solid var(--line);border-radius:8px;padding:9px;max-width:100%}.notice{color:#69604d;font-size:.85rem;margin:0 0 17px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.room{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,border .2s}.room:hover{box-shadow:0 6px 24px #5847190c;border-color:#d4c68d}.room.selected{border:2px solid #b9932f;box-shadow:0 0 0 2px #f4dd8055}.room-top{padding:17px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fbf7e9;border-bottom:1px solid #f2eedc}.company{font-size:.85rem;font-weight:800;max-width:67%;overflow-wrap:anywhere}.format{font-size:.72rem;background:#fff;border:1px solid #e2dac0;border-radius:6px;padding:4px 8px;text-align:right;white-space:nowrap}.room-content{padding:19px 20px 15px;display:flex;flex-direction:column;flex:1;gap:11px}.room-title{font-size:1.19rem;line-height:1.23;letter-spacing:-.02em;overflow-wrap:anywhere}.location{font-size:.87rem;color:var(--muted);margin:0}.metro{display:flex;align-items:center;gap:6px;font-size:.82rem;font-weight:650}.metro::before{content:'М';display:flex;align-items:center;justify-content:center;flex:none;width:19px;height:19px;border-radius:50%;background:#f3e7b5;color:#7c6221;font-weight:800;font-size:.7rem}.capacity{font-size:.93rem;font-weight:700}.features{display:flex;gap:5px;flex-wrap:wrap;min-height:28px}.feature{font-size:.76rem;border:1px solid #e9e4d6;padding:4px 8px;border-radius:6px;color:#655d49}.room-bottom{padding:15px 20px 19px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px}.price{font-size:1.37rem;font-weight:800;letter-spacing:-.035em;line-height:1.22}.price small{font-size:.79rem;font-weight:500;letter-spacing:0;color:var(--muted)}.room-bottom .btn{width:100%}.room-bottom .direct{font-size:.83rem;color:var(--muted);text-align:center}.more{display:flex;justify-content:center;margin:23px 0 0}.empty{grid-column:1/-1;text-align:center;padding:40px 16px;border:1px dashed #cfc6a9;border-radius:16px;background:#fff}.selection{margin-top:45px;margin-bottom:45px}.contact-panel{border:1px solid var(--line);border-radius:22px;background:#fff;overflow:hidden}.contact-grid{display:grid;grid-template-columns:1fr 1fr}.contact-info{padding:28px;background:#fff6ce;border-right:1px solid #f1e6b2}.contact-info h3{font-size:1.5rem;letter-spacing:-.03em;margin:8px 0}.contact-info p{margin-bottom:12px}.contact-data{border-top:1px solid #e7d69a;padding-top:16px;margin-top:18px;display:grid;gap:12px;overflow-wrap:anywhere}.contact-data strong{font-size:1rem;display:block}.contact-data a{color:#4d3d0d;text-decoration:underline;text-decoration-color:#b5a165;text-underline-offset:3px}.contact-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}.contact-actions .btn{flex:1}.request{padding:28px}.request h3{margin-bottom:6px}.request p{font-size:.9rem;color:var(--muted);margin-bottom:16px}.request-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.request .field input{background:var(--paper)}.request .message{margin-top:14px}.request textarea{min-height:110px;font-size:.86rem;line-height:1.45}.request-buttons{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.status{font-size:.83rem;margin-top:10px;color:var(--green);min-height:1.1em}.error{color:#a13322}.booking-empty{padding:26px;color:var(--muted);background:#fff;border:1px dashed #dcd2b0;border-radius:16px}.explain{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0 46px}.step{padding:18px;background:#fff;border:1px solid var(--line);border-radius:14px}.step h3{font-size:1rem;margin-bottom:6px}.step p{font-size:.88rem;color:var(--muted);margin:0}.foot{border-top:1px solid var(--line);padding:25px 0 30px;display:flex;justify-content:space-between;align-items:flex-start;gap:32px}.foot p{max-width:740px;margin:0 0 6px}.foot a{text-decoration:underline}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}[hidden]{display:none!important}
+@media(max-width:1040px){.hero-main{padding:36px}.hero-aside{padding:25px 20px}.filter-row{grid-template-columns:repeat(3,minmax(0,1fr))}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:690px){.wrap{width:calc(100% - 26px)}.nav{min-height:64px;gap:12px}.nav-links{gap:13px;font-size:.83rem}.nav-links a:last-child,.tag-city{display:none}.logo{font-size:1.2rem;letter-spacing:.14em}.logo-mark{width:15px;height:15px}.hero{grid-template-columns:1fr;margin:14px 0 16px;border-radius:18px}.hero-main{padding:28px 20px}.hero-main h1{font-size:42px}.hero-main p{font-size:.96rem}.hero-aside{border-left:0;border-top:1px solid #e7d89d;padding:17px;gap:12px}.stat{padding:12px}.stat strong{font-size:1.6rem}.where button{min-height:36px}.filter-panel{padding:14px;margin-bottom:23px}.search-row,.filter-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.search-row .field:first-child{grid-column:1/-1}.search-row .field:nth-child(2){grid-column:1/-1}.filter-row .field:last-child{grid-column:1/-1}.field input,.field select,.field textarea{font-size:16px;padding:8px;min-height:44px}.cards{grid-template-columns:1fr}.catalog-head{gap:11px;align-items:flex-start}.catalog-head h2{font-size:33px}.contact-grid{grid-template-columns:1fr}.contact-info{border-right:0;border-bottom:1px solid #eddca4;padding:22px}.request{padding:22px}.explain{grid-template-columns:1fr}.foot{flex-direction:column;gap:12px}.selection{margin-top:32px}.format{white-space:normal}.room-title{font-size:1.22rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a href="#" aria-label="AMBER — главная" class="logo"><span class="logo-mark" aria-hidden="true"></span>AMBER</a><nav class="nav-links" aria-label="Навигация"><a href="#catalog">Каталог</a><a href="#how">Как это работает</a><a href="#contacts">Контакты площадки</a></nav><span class="tag-city">Москва</span></div></header>
+<main class="wrap">
+<section class="hero"><div class="hero-main"><div class="eyebrow">Независимый каталог переговорных Москвы</div><h1>Место для любой встречи.</h1><p>Найдите переговорную, кабинет или конференц-зал у разных компаний. Сравните адреса, вместимость и тарифы — и договоритесь об аренде напрямую.</p><a class="btn btn-dark" href="#filters">Найти переговорную <span aria-hidden="true">↓</span></a></div><div class="hero-aside"><p class="hero-aside-title">Выберите удобную часть города</p><div class="stat-line"><div class="stat"><strong id="statRooms">41</strong><span>вариант аренды</span></div><div class="stat"><strong id="statLocations">14</strong><span>адресов</span></div><div class="stat"><strong id="statCompanies">11</strong><span>компаний</span></div></div><div class="where" id="quickRegions"></div><p class="tiny muted" style="margin:0">Каталог собран из открытых данных самих площадок.</p></div></section>
+<section id="filters" class="filter-panel" aria-label="Фильтры поиска">
+<div class="search-row"><div class="field"><label for="query">Поиск по адресу, метро или компании</label><input id="query" type="search" placeholder="Например, Калужская или Worknation" autocomplete="off"></div><div class="field"><label for="location">Конкретный адрес</label><select id="location"><option value="">Все адреса</option></select></div></div>
+<div class="filter-row">
+<div class="field"><label for="region">Округ</label><select id="region"><option value="">Вся Москва</option></select></div>
+<div class="field"><label for="kind">Формат</label><select id="kind"><option value="">Любой формат</option></select></div>
+<div class="field"><label for="guests">Участников</label><input id="guests" type="number" min="1" max="500" step="1" placeholder="Любое число"></div>
+<div class="field"><label for="budget">Бюджет до, ₽/ч</label><input id="budget" type="number" min="0" step="100" placeholder="Без лимита"></div>
+<div class="field"><label for="company">Компания</label><select id="company"><option value="">Все компании</option></select></div>
+</div>
+<div class="filter-footer"><label class="check"><input id="screen" type="checkbox">С экраном или проектором</label><button type="button" class="reset" id="reset">Сбросить фильтры</button></div>
+<p class="tiny muted" style="margin:6px 0 0">Фильтр бюджета применяется к опубликованной почасовой цене «от»; предложения с оплатой за 4 часа, за день и по запросу при этом скрываются.</p>
+</section>
+<section id="catalog" aria-labelledby="catalogTitle">
+<div class="catalog-head"><div><h2 id="catalogTitle">Переговорные и залы</h2><p id="resultsCount" role="status" aria-live="polite" class="muted"></p></div><div><label class="sr" for="sort">Сортировка</label><select id="sort"><option value="default">Сначала по площадкам</option><option value="price">По почасовой цене ↑</option><option value="cap">По вместимости ↑</option><option value="capdesc">По вместимости ↓</option></select></div></div>
+<p class="notice">Наличие свободного времени, актуальную цену и условия уточняйте у компании.</p>
+<div class="cards" id="cards"></div><div class="more"><button id="more" class="btn btn-light" type="button" hidden>Показать ещё</button></div>
+</section>
+<section id="contacts" class="selection" aria-labelledby="contactsTitle"><h2 id="contactsTitle">Контакты выбранной площадки</h2><div id="chosen" aria-live="polite"><div class="booking-empty">Выберите подходящее помещение в каталоге. Здесь появятся адрес, телефон, официальный сайт и, если опубликована, электронная почта.</div></div></section>
+<section id="how"><h2>Как арендовать помещение</h2><div class="explain"><div class="step"><h3>Найдите подходящий вариант</h3><p>Используйте фильтры по месту встречи, количеству участников и бюджету.</p></div><div class="step"><h3>Сравните предложения</h3><p>Проверьте вместимость, формат и оборудование. Для фотографий перейдите на сайт площадки.</p></div><div class="step"><h3>Свяжитесь с владельцем</h3><p>Позвоните или отправьте запрос напрямую. Компания подтвердит цену и свободное время.</p></div></div></section>
+<footer class="foot"><div><p><strong>AMBER</strong> — не является владельцем помещений, не принимает оплату и не гарантирует доступность. Компании не являются партнёрами AMBER.</p><p class="tiny muted">Сведения взяты из публичных сайтов площадок.</p></div><a href="#filters" class="small">К поиску ↑</a></footer>
+</main>
+<noscript><p style="padding:20px">Для работы поиска и выбора площадки включите JavaScript.</p></noscript>
+<script>
+'use strict';
+const rooms=[
+  {
+    "id": "r1",
+    "loc": "sok-zem",
+    "site": "Земляной Вал",
+    "region": "ЦАО",
+    "metro": "Курская",
+    "address": "ул. Земляной Вал, 8",
+    "source": "https://sok.works/peregovornye/",
+    "kind": "Переговорная",
+    "name": "№704 Николай Лобачевский",
+    "cap": 4,
+    "price": 1000,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Тариф «от»; уточните стоимость для нерезидентов.",
+    "features": [
+      "Маркерная доска"
+    ],
+    "fromPrice": true,
+    "company": "SOK",
+    "phone": "+7 (499) 490-47-10",
+    "email": "",
+    "contact": "https://sok.works/peregovornye/"
+  },
+  {
+    "id": "r2",
+    "loc": "sok-arena",
+    "site": "Арена Парк",
+    "region": "САО",
+    "metro": "Динамо",
+    "address": "Ленинградский проспект, 36с10",
+    "source": "https://sok.works/peregovornye/",
+    "kind": "Переговорная",
+    "name": "№201 Виктор Блинов",
+    "cap": 8,
+    "price": 4000,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Тариф «от»; уточните стоимость для нерезидентов.",
+    "features": [
+      "Экран"
+    ],
+    "fromPrice": true,
+    "company": "SOK",
+    "phone": "+7 (499) 490-47-10",
+    "email": "",
+    "contact": "https://sok.works/peregovornye/"
+  },
+  {
+    "id": "r3",
+    "loc": "sok-zem",
+    "site": "Земляной Вал",
+    "region": "ЦАО",
+    "metro": "Курская",
+    "address": "ул. Земляной Вал, 8",
+    "source": "https://sok.works/peregovornye/",
+    "kind": "Переговорная",
+    "name": "№607 Сергей Королёв",
+    "cap": 8,
+    "price": 2000,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Тариф «от»; уточните стоимость для нерезидентов.",
+    "features": [
+      "Экран",
+      "Маркерная доска"
+    ],
+    "fromPrice": true,
+    "company": "SOK",
+    "phone": "+7 (499) 490-47-10",
+    "email": "",
+    "contact": "https://sok.works/peregovornye/"
+  },
+  {
+    "id": "r4",
+    "loc": "wk-kom",
+    "site": "Комсомольская",
+    "region": "ЦАО",
+    "metro": "Комсомольская",
+    "address": "Новорязанская ул., 8",
+    "source": "https://workki.co/",
+    "kind": "Переговорная",
+    "name": "Малая переговорная",
+    "cap": 5,
+    "price": 1800,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Тариф опубликован для локации Комсомольская. Доступ уточнить у менеджера.",
+    "features": [
+      "Экран"
+    ],
+    "fromPrice": false,
+    "company": "WORKKI",
+    "phone": "+7 (495) 252-50-05",
+    "email": "info@workki.co",
+    "contact": "https://workki.co/"
+  },
+  {
+    "id": "r5",
+    "loc": "wk-kom",
+    "site": "Комсомольская",
+    "region": "ЦАО",
+    "metro": "Комсомольская",
+    "address": "Новорязанская ул., 8",
+    "source": "https://workki.co/",
+    "kind": "Переговорная",
+    "name": "Большая переговорная",
+    "cap": 8,
+    "price": 2500,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Тариф опубликован для локации Комсомольская. Доступ уточнить у менеджера.",
+    "features": [
+      "Экран"
+    ],
+    "fromPrice": false,
+    "company": "WORKKI",
+    "phone": "+7 (495) 252-50-05",
+    "email": "info@workki.co",
+    "contact": "https://workki.co/"
+  },
+  {
+    "id": "r6",
+    "loc": "wk-kom",
+    "site": "Комсомольская",
+    "region": "ЦАО",
+    "metro": "Комсомольская",
+    "address": "Новорязанская ул., 8",
+    "source": "https://workki.co/locations/komsomolskaya",
+    "kind": "Конференц-зал",
+    "name": "Конференц-зал",
+    "cap": 100,
+    "price": 6000,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": 3,
+    "note": "",
+    "features": [],
+    "fromPrice": true,
+    "company": "WORKKI",
+    "phone": "+7 (495) 252-50-05",
+    "email": "info@workki.co",
+    "contact": "https://workki.co/"
+  },
+  {
+    "id": "r7",
+    "loc": "wk-tul",
+    "site": "Тульская",
+    "region": "ЮАО",
+    "metro": "Тульская",
+    "address": "Большая Тульская ул., 19",
+    "source": "https://workki.co/locations/biznes_tsentr_workki_na_tulskoy_stantsiya_metro_tulskaya",
+    "kind": "Переговорная",
+    "name": "Малая переговорная",
+    "cap": 6,
+    "price": 2200,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "",
+    "features": [
+      "Экран"
+    ],
+    "fromPrice": false,
+    "company": "WORKKI",
+    "phone": "+7 (495) 252-50-05",
+    "email": "info@workki.co",
+    "contact": "https://workki.co/"
+  },
+  {
+    "id": "r8",
+    "loc": "wk-tul",
+    "site": "Тульская",
+    "region": "ЮАО",
+    "metro": "Тульская",
+    "address": "Большая Тульская ул., 19",
+    "source": "https://workki.co/locations/biznes_tsentr_workki_na_tulskoy_stantsiya_metro_tulskaya",
+    "kind": "Переговорная",
+    "name": "Большая переговорная",
+    "cap": 8,
+    "price": 2500,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "",
+    "features": [
+      "Экран"
+    ],
+    "fromPrice": false,
+    "company": "WORKKI",
+    "phone": "+7 (495) 252-50-05",
+    "email": "info@workki.co",
+    "contact": "https://workki.co/"
+  },
+  {
+    "id": "r9",
+    "loc": "wk-kal",
+    "site": "Калужская",
+    "region": "ЮЗАО",
+    "metro": "Калужская",
+    "address": "ул. Бутлерова, 17",
+    "source": "https://workki.co/locations/neo-geo",
+    "kind": "Переговорная",
+    "name": "Большая переговорная",
+    "cap": 12,
+    "price": 1200,
+    "unit": "hour",
+    "high": 1900,
+    "weekend": null,
+    "minimum": null,
+    "note": "Сеть публикует диапазон тарифов в зависимости от комнаты.",
+    "features": [],
+    "fromPrice": false,
+    "company": "WORKKI",
+    "phone": "+7 (495) 252-50-05",
+    "email": "info@workki.co",
+    "contact": "https://workki.co/"
+  },
+  {
+    "id": "r10",
+    "loc": "wk-kal",
+    "site": "Калужская",
+    "region": "ЮЗАО",
+    "metro": "Калужская",
+    "address": "ул. Бутлерова, 17",
+    "source": "https://workki.co/locations/neo-geo",
+    "kind": "Переговорная",
+    "name": "Малая переговорная",
+    "cap": 7,
+    "price": 900,
+    "unit": "hour",
+    "high": 1200,
+    "weekend": null,
+    "minimum": null,
+    "note": "Варианты на 5–7 мест; конкретную комнату подтвердит менеджер.",
+    "features": [
+      "Экран"
+    ],
+    "fromPrice": false,
+    "company": "WORKKI",
+    "phone": "+7 (495) 252-50-05",
+    "email": "info@workki.co",
+    "contact": "https://workki.co/"
+  },
+  {
+    "id": "r11",
+    "loc": "wn",
+    "site": "Федерация-Восток, 37 этаж",
+    "region": "ЦАО",
+    "metro": "Деловой центр",
+    "address": "Пресненская наб., 12",
+    "source": "https://worknation.ru/meeting-rooms",
+    "kind": "Переговорная",
+    "name": "Тенгри",
+    "cap": 14,
+    "price": 6000,
+    "unit": "hour",
+    "high": null,
+    "weekend": 4800,
+    "minimum": null,
+    "note": "37 этаж. В выходные — 4 800 ₽/ч.",
+    "features": [
+      "Экран",
+      "Видеосвязь",
+      "Панорамный вид"
+    ],
+    "fromPrice": false,
+    "company": "Worknation",
+    "phone": "+7 (925) 305-55-55",
+    "email": "hello@worknation.ru",
+    "contact": "https://worknation.ru/"
+  },
+  {
+    "id": "r12",
+    "loc": "wn",
+    "site": "Федерация-Восток, 37 этаж",
+    "region": "ЦАО",
+    "metro": "Деловой центр",
+    "address": "Пресненская наб., 12",
+    "source": "https://worknation.ru/meeting-rooms",
+    "kind": "Переговорная",
+    "name": "Эльбрус",
+    "cap": 6,
+    "price": 2500,
+    "unit": "hour",
+    "high": null,
+    "weekend": 2000,
+    "minimum": null,
+    "note": "37 этаж. В выходные — 2 000 ₽/ч.",
+    "features": [
+      "Экран",
+      "Маркерная доска"
+    ],
+    "fromPrice": false,
+    "company": "Worknation",
+    "phone": "+7 (925) 305-55-55",
+    "email": "hello@worknation.ru",
+    "contact": "https://worknation.ru/"
+  },
+  {
+    "id": "r13",
+    "loc": "wn",
+    "site": "Федерация-Восток, 37 этаж",
+    "region": "ЦАО",
+    "metro": "Деловой центр",
+    "address": "Пресненская наб., 12",
+    "source": "https://worknation.ru/meeting-rooms",
+    "kind": "Переговорная",
+    "name": "Монблан",
+    "cap": 6,
+    "price": 2500,
+    "unit": "hour",
+    "high": null,
+    "weekend": 2000,
+    "minimum": null,
+    "note": "37 этаж. В выходные — 2 000 ₽/ч.",
+    "features": [
+      "Экран",
+      "Маркерная доска"
+    ],
+    "fromPrice": false,
+    "company": "Worknation",
+    "phone": "+7 (925) 305-55-55",
+    "email": "hello@worknation.ru",
+    "contact": "https://worknation.ru/"
+  },
+  {
+    "id": "r14",
+    "loc": "wn",
+    "site": "Федерация-Восток, 37 этаж",
+    "region": "ЦАО",
+    "metro": "Деловой центр",
+    "address": "Пресненская наб., 12",
+    "source": "https://worknation.ru/meeting-rooms",
+    "kind": "Переговорная",
+    "name": "Эверест",
+    "cap": 6,
+    "price": 2500,
+    "unit": "hour",
+    "high": null,
+    "weekend": 2000,
+    "minimum": null,
+    "note": "37 этаж. В выходные — 2 000 ₽/ч.",
+    "features": [
+      "Экран",
+      "Маркерная доска"
+    ],
+    "fromPrice": false,
+    "company": "Worknation",
+    "phone": "+7 (925) 305-55-55",
+    "email": "hello@worknation.ru",
+    "contact": "https://worknation.ru/"
+  },
+  {
+    "id": "r15",
+    "loc": "prom",
+    "site": "БЦ Хамелеон",
+    "region": "ЮВАО",
+    "metro": "Стахановская",
+    "address": "Рязанский проспект, 10с18",
+    "source": "https://promzona.msk.ru/tarif",
+    "kind": "Кабинет",
+    "name": "VIP",
+    "cap": 4,
+    "price": 1000,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": 4,
+    "note": "Минимум 4 часа; отдельная кухня. БЦ, 4 этаж, офис 4.1.",
+    "features": [
+      "Экран",
+      "Флипчарт",
+      "Кухня"
+    ],
+    "fromPrice": false,
+    "company": "Промзона",
+    "phone": "+7 (495) 287-65-01",
+    "email": "info@promzona.msk.ru",
+    "contact": "https://promzona.msk.ru/contacts"
+  },
+  {
+    "id": "r16",
+    "loc": "prom",
+    "site": "БЦ Хамелеон",
+    "region": "ЮВАО",
+    "metro": "Стахановская",
+    "address": "Рязанский проспект, 10с18",
+    "source": "https://promzona.msk.ru/tarif",
+    "kind": "Кабинет",
+    "name": "Кабинет",
+    "cap": 6,
+    "price": 750,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "БЦ, 4 этаж, офис 4.1.",
+    "features": [
+      "Флипчарт"
+    ],
+    "fromPrice": false,
+    "company": "Промзона",
+    "phone": "+7 (495) 287-65-01",
+    "email": "info@promzona.msk.ru",
+    "contact": "https://promzona.msk.ru/contacts"
+  },
+  {
+    "id": "r17",
+    "loc": "prom",
+    "site": "БЦ Хамелеон",
+    "region": "ЮВАО",
+    "metro": "Стахановская",
+    "address": "Рязанский проспект, 10с18",
+    "source": "https://promzona.msk.ru/tarif",
+    "kind": "Лофт",
+    "name": "Лофт",
+    "cap": 20,
+    "price": 1200,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "БЦ, 4 этаж, офис 4.1.",
+    "features": [
+      "Проектор",
+      "Экран",
+      "Флипчарт"
+    ],
+    "fromPrice": false,
+    "company": "Промзона",
+    "phone": "+7 (495) 287-65-01",
+    "email": "info@promzona.msk.ru",
+    "contact": "https://promzona.msk.ru/contacts"
+  },
+  {
+    "id": "r18",
+    "loc": "prom",
+    "site": "БЦ Хамелеон",
+    "region": "ЮВАО",
+    "metro": "Стахановская",
+    "address": "Рязанский проспект, 10с18",
+    "source": "https://promzona.msk.ru/tarif",
+    "kind": "Конференц-зал",
+    "name": "Конференц-зал",
+    "cap": 20,
+    "price": 1500,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "БЦ, 4 этаж, офис 4.1.",
+    "features": [
+      "Проектор",
+      "Экран",
+      "Флипчарт"
+    ],
+    "fromPrice": false,
+    "company": "Промзона",
+    "phone": "+7 (495) 287-65-01",
+    "email": "info@promzona.msk.ru",
+    "contact": "https://promzona.msk.ru/contacts"
+  },
+  {
+    "id": "r19",
+    "loc": "bot",
+    "site": "БЦ Сильвер Стоун",
+    "region": "СВАО",
+    "metro": "Ботанический сад / Свиблово",
+    "address": "проезд Серебрякова, 14с15",
+    "source": "https://coworking-oak.ru/peregovornye/",
+    "kind": "Переговорная",
+    "name": "Джунгли",
+    "cap": 6,
+    "price": 1400,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Пропускная система: согласуйте посещение заранее.",
+    "features": [
+      "Wi-Fi",
+      "Канцелярия",
+      "Кондиционер"
+    ],
+    "fromPrice": false,
+    "company": "Botanika 24",
+    "phone": "+7 (499) 650-55-56",
+    "email": "s.reception@oak24.ru",
+    "contact": "https://coworking-oak.ru/kontakty/"
+  },
+  {
+    "id": "r20",
+    "loc": "bot",
+    "site": "БЦ Сильвер Стоун",
+    "region": "СВАО",
+    "metro": "Ботанический сад / Свиблово",
+    "address": "проезд Серебрякова, 14с15",
+    "source": "https://coworking-oak.ru/peregovornye/",
+    "kind": "Переговорная",
+    "name": "Город",
+    "cap": 6,
+    "price": 1400,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "",
+    "features": [
+      "Экран",
+      "Wi-Fi"
+    ],
+    "fromPrice": false,
+    "company": "Botanika 24",
+    "phone": "+7 (499) 650-55-56",
+    "email": "s.reception@oak24.ru",
+    "contact": "https://coworking-oak.ru/kontakty/"
+  },
+  {
+    "id": "r21",
+    "loc": "bot",
+    "site": "БЦ Сильвер Стоун",
+    "region": "СВАО",
+    "metro": "Ботанический сад / Свиблово",
+    "address": "проезд Серебрякова, 14с15",
+    "source": "https://coworking-oak.ru/peregovornye/",
+    "kind": "Переговорная",
+    "name": "Одуванчики",
+    "cap": 6,
+    "price": 1400,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "",
+    "features": [
+      "Маркерная доска",
+      "Wi-Fi",
+      "Кухня"
+    ],
+    "fromPrice": false,
+    "company": "Botanika 24",
+    "phone": "+7 (499) 650-55-56",
+    "email": "s.reception@oak24.ru",
+    "contact": "https://coworking-oak.ru/kontakty/"
+  },
+  {
+    "id": "r22",
+    "loc": "bot",
+    "site": "БЦ Сильвер Стоун",
+    "region": "СВАО",
+    "metro": "Ботанический сад / Свиблово",
+    "address": "проезд Серебрякова, 14с15",
+    "source": "https://coworking-oak.ru/peregovornye/",
+    "kind": "Переговорная",
+    "name": "Карандаши",
+    "cap": 12,
+    "price": 1800,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "",
+    "features": [
+      "Проектор",
+      "Экран",
+      "Маркерная доска",
+      "Wi-Fi"
+    ],
+    "fromPrice": false,
+    "company": "Botanika 24",
+    "phone": "+7 (499) 650-55-56",
+    "email": "s.reception@oak24.ru",
+    "contact": "https://coworking-oak.ru/kontakty/"
+  },
+  {
+    "id": "r23",
+    "loc": "bot",
+    "site": "БЦ Сильвер Стоун",
+    "region": "СВАО",
+    "metro": "Ботанический сад / Свиблово",
+    "address": "проезд Серебрякова, 14с15",
+    "source": "https://coworking-oak.ru/peregovornye/",
+    "kind": "Конференц-зал",
+    "name": "Аквариум",
+    "cap": 54,
+    "price": 4000,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "",
+    "features": [
+      "Проектор",
+      "Экран",
+      "Маркерная доска",
+      "Wi-Fi",
+      "Чай/кофе"
+    ],
+    "fromPrice": false,
+    "company": "Botanika 24",
+    "phone": "+7 (499) 650-55-56",
+    "email": "s.reception@oak24.ru",
+    "contact": "https://coworking-oak.ru/kontakty/"
+  },
+  {
+    "id": "r24",
+    "loc": "izm",
+    "site": "Конгресс-центр",
+    "region": "ВАО",
+    "metro": "Партизанская",
+    "address": "Измайловское шоссе, 71к4Г-Д",
+    "source": "https://www.izmailovo.ru/conference-halls/",
+    "kind": "Переговорная",
+    "name": "Торжок",
+    "cap": 12,
+    "price": 7200,
+    "unit": "4h",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Тариф за 4 часа; вместимость зависит от рассадки.",
+    "features": [],
+    "fromPrice": false,
+    "company": "Измайлово Гамма–Дельта",
+    "phone": "+7 (499) 166-61-65",
+    "email": "zal@izmailovo.ru",
+    "contact": "https://www.izmailovo.ru/conference-halls/"
+  },
+  {
+    "id": "r25",
+    "loc": "izm",
+    "site": "Конгресс-центр",
+    "region": "ВАО",
+    "metro": "Партизанская",
+    "address": "Измайловское шоссе, 71к4Г-Д",
+    "source": "https://www.izmailovo.ru/conference-halls/",
+    "kind": "Переговорная",
+    "name": "Мышкин",
+    "cap": 20,
+    "price": 7200,
+    "unit": "4h",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Тариф за 4 часа; вместимость зависит от рассадки.",
+    "features": [],
+    "fromPrice": false,
+    "company": "Измайлово Гамма–Дельта",
+    "phone": "+7 (499) 166-61-65",
+    "email": "zal@izmailovo.ru",
+    "contact": "https://www.izmailovo.ru/conference-halls/"
+  },
+  {
+    "id": "r26",
+    "loc": "izm",
+    "site": "Конгресс-центр",
+    "region": "ВАО",
+    "metro": "Партизанская",
+    "address": "Измайловское шоссе, 71к4Г-Д",
+    "source": "https://www.izmailovo.ru/conference-halls/",
+    "kind": "Переговорная",
+    "name": "Муром",
+    "cap": 24,
+    "price": 9600,
+    "unit": "4h",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Тариф за 4 часа; вместимость зависит от рассадки.",
+    "features": [],
+    "fromPrice": false,
+    "company": "Измайлово Гамма–Дельта",
+    "phone": "+7 (499) 166-61-65",
+    "email": "zal@izmailovo.ru",
+    "contact": "https://www.izmailovo.ru/conference-halls/"
+  },
+  {
+    "id": "r27",
+    "loc": "izm",
+    "site": "Конгресс-центр",
+    "region": "ВАО",
+    "metro": "Партизанская",
+    "address": "Измайловское шоссе, 71к4Г-Д",
+    "source": "https://www.izmailovo.ru/conference-halls/",
+    "kind": "Конференц-зал",
+    "name": "Коломна",
+    "cap": 50,
+    "price": 10400,
+    "unit": "4h",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Тариф за 4 часа; вместимость зависит от рассадки.",
+    "features": [],
+    "fromPrice": false,
+    "company": "Измайлово Гамма–Дельта",
+    "phone": "+7 (499) 166-61-65",
+    "email": "zal@izmailovo.ru",
+    "contact": "https://www.izmailovo.ru/conference-halls/"
+  },
+  {
+    "id": "r28",
+    "loc": "strog",
+    "site": "Технопарк",
+    "region": "СЗАО",
+    "metro": "Строгино",
+    "address": "ул. Твардовского, 8",
+    "source": "https://tpstrogino.ru/coworking/meeting-rooms/",
+    "kind": "Переговорная",
+    "name": "Переговорная №1",
+    "cap": 15,
+    "price": 600,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Опубликованные пакеты: 1 ч — 600 ₽, 4 ч — 2 200 ₽, 8 ч — 4 160 ₽.",
+    "features": [
+      "Экран",
+      "Маркерная доска"
+    ],
+    "fromPrice": false,
+    "company": "Технопарк Строгино",
+    "phone": "+7 (495) 248-00-88",
+    "email": "office_strogino@dtimos.ru",
+    "contact": "https://tpstrogino.ru/coworking/meeting-rooms/"
+  },
+  {
+    "id": "r29",
+    "loc": "strog",
+    "site": "Технопарк",
+    "region": "СЗАО",
+    "metro": "Строгино",
+    "address": "ул. Твардовского, 8",
+    "source": "https://tpstrogino.ru/coworking/meeting-rooms/",
+    "kind": "Переговорная",
+    "name": "Переговорная №2",
+    "cap": 10,
+    "price": 600,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Опубликованные пакеты: 1 ч — 600 ₽, 4 ч — 2 200 ₽, 8 ч — 4 160 ₽.",
+    "features": [
+      "Экран",
+      "Флипчарт"
+    ],
+    "fromPrice": false,
+    "company": "Технопарк Строгино",
+    "phone": "+7 (495) 248-00-88",
+    "email": "office_strogino@dtimos.ru",
+    "contact": "https://tpstrogino.ru/coworking/meeting-rooms/"
+  },
+  {
+    "id": "r30",
+    "loc": "strog",
+    "site": "Технопарк",
+    "region": "СЗАО",
+    "metro": "Строгино",
+    "address": "ул. Твардовского, 8",
+    "source": "https://tpstrogino.ru/coworking/meeting-rooms/",
+    "kind": "Переговорная",
+    "name": "Переговорная №3",
+    "cap": 8,
+    "price": 600,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Опубликованные пакеты: 1 ч — 600 ₽, 4 ч — 2 200 ₽, 8 ч — 4 160 ₽.",
+    "features": [
+      "Маркерная доска"
+    ],
+    "fromPrice": false,
+    "company": "Технопарк Строгино",
+    "phone": "+7 (495) 248-00-88",
+    "email": "office_strogino@dtimos.ru",
+    "contact": "https://tpstrogino.ru/coworking/meeting-rooms/"
+  },
+  {
+    "id": "r31",
+    "loc": "strog",
+    "site": "Технопарк",
+    "region": "СЗАО",
+    "metro": "Строгино",
+    "address": "ул. Твардовского, 8",
+    "source": "https://tpstrogino.ru/coworking/conference-hall/",
+    "kind": "Конференц-зал",
+    "name": "Конференц-зал",
+    "cap": 90,
+    "price": 2700,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Пакеты: 1 ч — 2 700 ₽, 4 ч — 8 500 ₽, 8 ч — 16 000 ₽.",
+    "features": [
+      "Проектор",
+      "Экран",
+      "Микрофоны",
+      "Флипчарт"
+    ],
+    "fromPrice": false,
+    "company": "Технопарк Строгино",
+    "phone": "+7 (495) 248-00-88",
+    "email": "office_strogino@dtimos.ru",
+    "contact": "https://tpstrogino.ru/coworking/meeting-rooms/"
+  },
+  {
+    "id": "r32",
+    "loc": "mit",
+    "site": "Отель",
+    "region": "СЗАО",
+    "metro": "Волоколамская",
+    "address": "Пятницкое шоссе, 18",
+    "source": "https://hotelmitino.ru/events",
+    "kind": "Переговорная",
+    "name": "Комната для переговоров",
+    "cap": 14,
+    "price": 1250,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Сайт отеля указывает 14 и 20 мест в разных частях страницы; для 15–20 человек уточните рассадку.",
+    "features": [
+      "Wi-Fi",
+      "Флипчарт",
+      "Кондиционер"
+    ],
+    "fromPrice": true,
+    "company": "Отель Митино",
+    "phone": "+7 (495) 799-55-25",
+    "email": "info@hotelmitino.ru",
+    "contact": "https://hotelmitino.ru/contacts"
+  },
+  {
+    "id": "r33",
+    "loc": "mit",
+    "site": "Отель",
+    "region": "СЗАО",
+    "metro": "Волоколамская",
+    "address": "Пятницкое шоссе, 18",
+    "source": "https://hotelmitino.ru/events",
+    "kind": "Конференц-зал",
+    "name": "Конференц-зал",
+    "cap": 90,
+    "price": 2550,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Вместимость зависит от рассадки.",
+    "features": [
+      "Wi-Fi",
+      "Флипчарт"
+    ],
+    "fromPrice": true,
+    "company": "Отель Митино",
+    "phone": "+7 (495) 799-55-25",
+    "email": "info@hotelmitino.ru",
+    "contact": "https://hotelmitino.ru/contacts"
+  },
+  {
+    "id": "r34",
+    "loc": "royal",
+    "site": "Отель",
+    "region": "СВАО",
+    "metro": "Физтех / Марк",
+    "address": "Дмитровское шоссе, 163Ак2",
+    "source": "https://sk-royal.ru/hotels/msk/conference/",
+    "kind": "Переговорная",
+    "name": "Зал встреч",
+    "cap": 20,
+    "price": 16000,
+    "unit": "day",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Вместимость зависит от рассадки; тариф за день, длительность уточнить.",
+    "features": [
+      "Проектор",
+      "Экран",
+      "Флипчарт"
+    ],
+    "fromPrice": true,
+    "company": "SK Royal Москва",
+    "phone": "+7 (495) 988-54-85",
+    "email": "sales.msc@sk-royal.ru",
+    "contact": "https://sk-royal.ru/hotels/msk/contacts/"
+  },
+  {
+    "id": "r35",
+    "loc": "royal",
+    "site": "Отель",
+    "region": "СВАО",
+    "metro": "Физтех / Марк",
+    "address": "Дмитровское шоссе, 163Ак2",
+    "source": "https://sk-royal.ru/hotels/msk/conference/",
+    "kind": "Конференц-зал",
+    "name": "Бриллиантовый — секция 1",
+    "cap": 60,
+    "price": 3000,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Зал-трансформер; максимальная вместимость секции зависит от формата.",
+    "features": [
+      "Проектор",
+      "Экран",
+      "Флипчарт"
+    ],
+    "fromPrice": true,
+    "company": "SK Royal Москва",
+    "phone": "+7 (495) 988-54-85",
+    "email": "sales.msc@sk-royal.ru",
+    "contact": "https://sk-royal.ru/hotels/msk/contacts/"
+  },
+  {
+    "id": "r36",
+    "loc": "meet",
+    "site": "Кузнецкий Мост",
+    "region": "ЦАО",
+    "metro": "Кузнецкий Мост",
+    "address": "ул. Кузнецкий Мост, 7",
+    "source": "https://meettroom.ru/prices/",
+    "kind": "Переговорная",
+    "name": "Париж",
+    "cap": 8,
+    "price": 1500,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Опубликованный дневной тариф; уточните условия у оператора.",
+    "features": [
+      "Флипчарт"
+    ],
+    "fromPrice": false,
+    "company": "Meettroom",
+    "phone": "+7 (495) 363-40-46",
+    "email": "mail@meettroom.ru",
+    "contact": "https://meettroom.ru/contacts/"
+  },
+  {
+    "id": "r37",
+    "loc": "meet",
+    "site": "Кузнецкий Мост",
+    "region": "ЦАО",
+    "metro": "Кузнецкий Мост",
+    "address": "ул. Кузнецкий Мост, 7",
+    "source": "https://meettroom.ru/prices/",
+    "kind": "Переговорная",
+    "name": "Рим",
+    "cap": 6,
+    "price": 1500,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Смарт-панель за отдельную плату; уточните текущий тариф.",
+    "features": [],
+    "fromPrice": false,
+    "company": "Meettroom",
+    "phone": "+7 (495) 363-40-46",
+    "email": "mail@meettroom.ru",
+    "contact": "https://meettroom.ru/contacts/"
+  },
+  {
+    "id": "r38",
+    "loc": "meet",
+    "site": "Кузнецкий Мост",
+    "region": "ЦАО",
+    "metro": "Кузнецкий Мост",
+    "address": "ул. Кузнецкий Мост, 7",
+    "source": "https://meettroom.ru/london/",
+    "kind": "Переговорная",
+    "name": "Лондон",
+    "cap": 10,
+    "price": 2000,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "",
+    "features": [
+      "Флипчарт",
+      "Маркерная доска",
+      "Wi-Fi"
+    ],
+    "fromPrice": false,
+    "company": "Meettroom",
+    "phone": "+7 (495) 363-40-46",
+    "email": "mail@meettroom.ru",
+    "contact": "https://meettroom.ru/contacts/"
+  },
+  {
+    "id": "r39",
+    "loc": "meet",
+    "site": "Кузнецкий Мост",
+    "region": "ЦАО",
+    "metro": "Кузнецкий Мост",
+    "address": "ул. Кузнецкий Мост, 7",
+    "source": "https://meettroom.ru/prices/",
+    "kind": "Переговорная",
+    "name": "Лос-Анджелес",
+    "cap": 15,
+    "price": 2000,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "",
+    "features": [
+      "Маркерная доска"
+    ],
+    "fromPrice": false,
+    "company": "Meettroom",
+    "phone": "+7 (495) 363-40-46",
+    "email": "mail@meettroom.ru",
+    "contact": "https://meettroom.ru/contacts/"
+  },
+  {
+    "id": "r40",
+    "loc": "meet",
+    "site": "Кузнецкий Мост",
+    "region": "ЦАО",
+    "metro": "Кузнецкий Мост",
+    "address": "ул. Кузнецкий Мост, 7",
+    "source": "https://meettroom.ru/prices/",
+    "kind": "Конференц-зал",
+    "name": "Нью-Йорк",
+    "cap": 30,
+    "price": 2500,
+    "unit": "hour",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "",
+    "features": [
+      "Флипчарт",
+      "Маркерная доска"
+    ],
+    "fromPrice": false,
+    "company": "Meettroom",
+    "phone": "+7 (495) 363-40-46",
+    "email": "mail@meettroom.ru",
+    "contact": "https://meettroom.ru/contacts/"
+  },
+  {
+    "id": "r41",
+    "loc": "rad",
+    "site": "Деловой центр",
+    "region": "ЗАО",
+    "metro": "Киевская",
+    "address": "пл. Евразии, 2",
+    "source": "https://slavyanskaya-moscow.ru/rentals",
+    "kind": "Переговорная",
+    "name": "Переговорная комната",
+    "cap": 14,
+    "price": null,
+    "unit": "quote",
+    "high": null,
+    "weekend": null,
+    "minimum": null,
+    "note": "Номер отдела аренды переговорных: добавочный 6750; стоимость и помещение уточняйте напрямую.",
+    "features": [],
+    "fromPrice": false,
+    "company": "Рэдиссон Славянская",
+    "phone": "+7 (495) 941-80-20",
+    "ext": "6750",
+    "email": "",
+    "contact": "https://slavyanskaya-moscow.ru/rentals"
+  }
+];
+const $=id=>document.getElementById(id);
+const regionNames={'ЦАО':'Центр','САО':'Север','СВАО':'Северо-восток','ВАО':'Восток','ЮВАО':'Юго-восток','ЮАО':'Юг','ЮЗАО':'Юго-запад','ЗАО':'Запад','СЗАО':'Северо-запад'};
+const rub=n=>Number(n).toLocaleString('ru-RU')+' ₽';
+const safe=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const norm=s=>String(s).toLowerCase().replace(/ё/g,'е').replace(/[.,/–—-]/g,' ').replace(/\s+/g,' ').trim();
+const mapURL=r=>'https://yandex.ru/maps/?text='+encodeURIComponent('Москва, '+r.address);
+const telephone=r=>'tel:'+r.phone.replace(/[^\d+]/g,'');
+const formats=[...new Set(rooms.map(r=>r.kind))].sort((a,b)=>a.localeCompare(b,'ru'));
+const companies=[...new Set(rooms.map(r=>r.company))].sort((a,b)=>a.localeCompare(b,'ru'));
+const places=[...new Map(rooms.map(r=>[r.loc,r])).values()];
+let chosen=null,limit=12,filtered=[];
+function option(value,label){return '<option value="'+safe(value)+'">'+safe(label)+'</option>'}
+$('region').insertAdjacentHTML('beforeend',Object.entries(regionNames).map(([k,n])=>option(k,k+' · '+n)).join(''));
+$('kind').insertAdjacentHTML('beforeend',formats.map(k=>option(k,k)).join(''));
+$('company').insertAdjacentHTML('beforeend',companies.map(c=>option(c,c)).join(''));
+$('location').insertAdjacentHTML('beforeend',places.sort((a,b)=>a.address.localeCompare(b.address,'ru')).map(r=>option(r.loc,r.address+' · '+r.company)).join(''));
+$('quickRegions').innerHTML=Object.entries(regionNames).map(([k,n])=>'<button type="button" data-region="'+k+'">'+safe(n)+'</button>').join('');
+$('statRooms').textContent=rooms.length;$('statLocations').textContent=places.length;$('statCompanies').textContent=companies.length;
+function priceHTML(r){
+ if(r.unit==='quote')return 'По запросу';
+ const amount=(r.fromPrice?'от ':'')+rub(r.price)+(r.high?' – '+rub(r.high):'');
+ const suffix=r.unit==='hour'?' / час':r.unit==='4h'?' / 4 часа':' / день';
+ return safe(amount)+'<small>'+suffix+'</small>';
+}
+function roomHTML(r){
+ return '<article class="room'+(chosen?.id===r.id?' selected':'')+'" data-id="'+r.id+'"><div class="room-top"><span class="company">'+safe(r.company)+'</span><span class="format">'+safe(r.kind)+'</span></div><div class="room-content"><h3 class="room-title">'+safe(r.name)+'</h3><div class="metro">'+safe(r.metro)+' · '+safe(r.region)+'</div><p class="location">'+safe(r.address)+'</p><div class="capacity">До '+r.cap+' чел.</div><div class="features">'+(r.features.length?r.features.slice(0,4).map(x=>'<span class="feature">'+safe(x)+'</span>').join(''):'<span class="tiny muted">Оснащение уточнить</span>')+'</div></div><div class="room-bottom"><div class="price">'+priceHTML(r)+'</div>'+(r.minimum?'<div class="tiny muted">Минимум '+r.minimum+' ч.</div>':'')+'<button class="btn select-room" type="button" data-id="'+r.id+'" aria-label="Контакты: '+safe(r.company+' '+r.name)+'">'+(chosen?.id===r.id?'Выбрано — контакты ↓':'Выбрать и связаться →')+'</button><a class="direct" href="'+safe(r.source)+'" target="_blank" rel="noopener noreferrer">Фото и условия у компании ↗</a></div></article>';
+}
+function getNum(id){const raw=$(id).value.trim();return raw!==''&&Number.isFinite(Number(raw))?Number(raw):null}
+function filter(resetLimit=true){
+ if(resetLimit)limit=12;
+ const q=norm($('query').value).split(' ').filter(Boolean),loc=$('location').value,reg=$('region').value,kind=$('kind').value,company=$('company').value,g=getNum('guests'),b=getNum('budget'),screen=$('screen').checked;
+ filtered=rooms.filter(r=>{
+ const hay=norm([r.company,r.name,r.site,r.region,regionNames[r.region],r.metro,r.address,r.kind,...r.features].join(' '));
+ return q.every(x=>hay.includes(x))&&(!loc||r.loc===loc)&&(!reg||r.region===reg)&&(!kind||r.kind===kind)&&(!company||r.company===company)&&(!g||r.cap>=g)&& (b===null||(r.unit==='hour'&&r.price!==null&&r.price<=b))&&(!screen||r.features.some(f=>['Экран','Проектор'].includes(f)));
+ });
+ const sort=$('sort').value;
+ if(sort==='price')filtered.sort((a,b)=>(a.unit==='hour'?a.price:Infinity)-(b.unit==='hour'?b.price:Infinity)||a.cap-b.cap);
+ if(sort==='cap')filtered.sort((a,b)=>a.cap-b.cap);
+ if(sort==='capdesc')filtered.sort((a,b)=>b.cap-a.cap);
+ $('resultsCount').textContent='Найдено: '+filtered.length+' из '+rooms.length+' · адресов: '+new Set(filtered.map(r=>r.loc)).size;
+ $('cards').innerHTML=filtered.length?filtered.slice(0,limit).map(roomHTML).join(''):'<div class="empty"><h3>Ничего не найдено</h3><p class="muted">Попробуйте изменить адрес, увеличить бюджет или снять часть фильтров.</p><button class="btn btn-light" type="button" id="emptyReset">Сбросить фильтры</button></div>';
+ $('more').hidden=limit>=filtered.length;$('more').textContent='Показать ещё '+Math.min(12,Math.max(0,filtered.length-limit))+' из '+Math.max(0,filtered.length-limit);
+}
+function reset(){for(const id of ['query','location','region','kind','guests','budget','company'])$(id).value='';$('screen').checked=false;$('sort').value='default';filter();}
+for(const id of ['query','location','region','kind','guests','budget','company','screen','sort'])$(id).addEventListener(id==='query'||id==='guests'||id==='budget'?'input':'change',()=>{
+ if(id==='region')$('location').value='';
+ if(id==='location'&&$('location').value){const r=places.find(p=>p.loc===$('location').value);$('region').value=r.region;}
+ filter();
+});
+$('reset').addEventListener('click',reset);
+$('quickRegions').addEventListener('click',e=>{const b=e.target.closest('button[data-region]');if(!b)return;reset();$('region').value=b.dataset.region;filter();$('catalog').scrollIntoView({behavior:'smooth'});});
+$('more').addEventListener('click',()=>{limit+=12;filter(false)});
+$('cards').addEventListener('click',e=>{if(e.target.closest('#emptyReset')){reset();return}const b=e.target.closest('.select-room');if(b)selectRoom(b.dataset.id)});
+function today(){const now=new Date();const m=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Moscow',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);const part=k=>m.find(p=>p.type===k).value;return part('year')+'-'+part('month')+'-'+part('day')}
+function selectRoom(id){
+ const r=rooms.find(x=>x.id===id);if(!r)return;chosen=r;
+ const g=Math.max(1,Math.min(r.cap,Math.floor(getNum('guests')||1)));
+ $('chosen').innerHTML='<div class="contact-panel"><div class="contact-grid"><div class="contact-info"><div class="eyebrow">'+safe(r.company)+' · '+safe(r.kind)+'</div><h3>'+safe(r.name)+'</h3><p>'+safe(r.site)+'</p><p class="price">'+priceHTML(r)+'</p><p class="small">До '+r.cap+' участников'+(r.minimum?' · от '+r.minimum+' ч.':'')+'</p>'+(r.note?'<p class="small muted">'+safe(r.note)+'</p>':'')+'<div class="contact-data"><div><span class="tiny muted">Адрес</span><strong>Москва, '+safe(r.address)+'</strong><a class="small" href="'+safe(mapURL(r))+'" target="_blank" rel="noopener noreferrer">Открыть на карте ↗</a></div><div><span class="tiny muted">Телефон компании</span><strong><a href="'+telephone(r)+'">'+safe(r.phone)+(r.ext?' (доб. '+safe(r.ext)+')':'')+'</a></strong></div>'+(r.email?'<div><span class="tiny muted">Электронная почта</span><strong><a href="mailto:'+safe(r.email)+'">'+safe(r.email)+'</a></strong></div>':'')+'<div><span class="tiny muted">Официальный сайт и контакты</span><strong><a target="_blank" rel="noopener noreferrer" href="'+safe(r.contact)+'">'+safe(new URL(r.contact).hostname)+'</a></strong><a class="small" href="'+safe(r.source)+'" target="_blank" rel="noopener noreferrer">Первоисточник тарифа ↗</a></div></div><div class="contact-actions"><a class="btn btn-dark" href="'+telephone(r)+'">Позвонить</a><a class="btn btn-light" href="'+safe(r.source)+'" target="_blank" rel="noopener noreferrer">Сайт площадки ↗</a></div></div><div class="request"><h3>Подготовьте запрос на аренду</h3><p>Укажите пожелания и скопируйте готовое сообщение. AMBER ничего не отправляет автоматически и не собирает персональные данные.</p><form id="requestForm"><div class="request-fields"><div class="field"><label for="reqDate">Дата встречи</label><input id="reqDate" type="date" min="'+today()+'"></div><div class="field"><label for="reqTime">Время (Москва)</label><input id="reqTime" type="time"></div><div class="field"><label for="reqGuests">Количество участников</label><input id="reqGuests" type="number" min="1" max="'+r.cap+'" value="'+g+'" required></div><div class="field"><label for="reqHours">Часов аренды</label><input id="reqHours" type="number" min="'+(r.minimum||1)+'" max="24" step="1" value="'+(r.minimum|| (r.unit==='4h'?4:1))+'" required></div></div><div class="field message"><label for="reqExtra">Дополнительные пожелания</label><input id="reqExtra" type="text" placeholder="Например, экран, вода, рассадка"></div><div class="field message"><label for="draft">Готовый текст (можно редактировать)</label><textarea id="draft" rows="6"></textarea></div><div class="request-buttons"><button class="btn" type="button" id="copy">Скопировать запрос</button>'+(r.email?'<a class="btn btn-light" id="emailDraft" href="mailto:'+safe(r.email)+'">Открыть почту ↗</a>':'')+'</div><div id="requestStatus" class="status" role="status"></div></form><p class="tiny" style="margin-top:10px">Бронирование подтверждает только сама площадка. При звонке уточните тариф, оборудование и порядок оплаты.</p></div></div></div>';
+ const update=()=>{
+  const date=$('reqDate').value,time=$('reqTime').value,guests=$('reqGuests').value,hours=$('reqHours').value,extra=$('reqExtra').value.trim();
+  const dateText=date?date.split('-').reverse().join('.'):'дату согласуем';
+  $('draft').value='Здравствуйте! Хочу уточнить возможность аренды помещения «'+r.name+'» ('+r.company+', Москва, '+r.address+').\nДата: '+dateText+'. Время: '+(time||'согласуем')+'.\nУчастников: '+(guests||'уточним')+'. Длительность: '+(hours||'уточним')+' ч.'+(extra?'\nПожелания: '+extra+'.':'')+'\nПодскажите, пожалуйста, доступно ли помещение, какая итоговая стоимость и условия бронирования? Спасибо!';
+  updateMail();$('requestStatus').textContent='';
+ };
+ function updateMail(){if(r.email)$('emailDraft').href='mailto:'+r.email+'?subject='+encodeURIComponent('Запрос аренды — '+r.name)+'&body='+encodeURIComponent($('draft').value);}
+ for(const id of ['reqDate','reqTime','reqGuests','reqHours','reqExtra'])$(id).addEventListener('input',update);
+ $('draft').addEventListener('input',updateMail);
+ $('requestForm').addEventListener('submit',e=>e.preventDefault());
+ function valid(){const f=$('requestForm');if(!f.checkValidity()){f.reportValidity();$('requestStatus').textContent='Проверьте количество гостей, дату и длительность.';$('requestStatus').className='status error';return false}return true}
+ $('copy').addEventListener('click',async()=>{if(!valid())return; const val=$('draft').value;let ok=false;try{await navigator.clipboard.writeText(val);ok=true}catch{}if(!ok){$('draft').focus();$('draft').select();try{ok=document.execCommand('copy')}catch{}}$('requestStatus').className='status'+(ok?'':' error');$('requestStatus').textContent=ok?'Запрос скопирован. Его можно отправить площадке.':'Текст выделен — скопируйте его вручную.'});
+ if(r.email)$('emailDraft').addEventListener('click',e=>{if(!valid())e.preventDefault();else updateMail()});
+ update();filter(false);$('contacts').scrollIntoView({behavior:'smooth',block:'start'});
+}
+filter();
+</script>
+</body></html>
